@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0908">
-  <meta name="description" content="VŸNTRA — DJ e produtor de música eletrônica de Santo André, SP. Electronic Press Kit oficial.">
+  <meta name="description" content="VŸNTRA — PRO+ ELITE 2.0. DJ e produtor de música eletrônica de Santo André, SP. Electronic Press Kit oficial.">
   <meta property="og:title" content="VŸNTRA — Electronic Press Kit">
   <meta property="og:description" content="Melodic Techno, House, Afro House e Tech House. Booking, música e materiais oficiais.">
   <meta property="og:type" content="website">
-  <title>VŸNTRA — Electronic Press Kit</title>
+  <title>VŸNTRA — PRO+ ELITE 2.0 | Electronic Press Kit</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -143,7 +143,7 @@
     }
     .hero-content {
       width: 100%; display: flex; flex-direction: column; align-items: center; text-align: center;
-      padding: 535px 0 72px; animation: rise .8s .1s both;
+      padding: 585px 0 82px; animation: rise .8s .1s both;
     }
     .eyebrow, .kicker {
       color: var(--gold); text-transform: uppercase; font: 600 .68rem "JetBrains Mono",monospace;
@@ -552,9 +552,9 @@
       .nav-right { gap: 4px; }
       .nav-cta { padding: 7px 9px; font-size: .56rem; }
       .languages button { padding: 4px; font-size: .64rem; }
-      .hero { min-height: 980px; }
+      .hero { min-height: 1080px; }
       .hero-photo { object-position: center 10%; }
-      .hero-content { padding: 415px 0 48px; }
+      .hero-content { padding: 465px 0 58px; }
       .hero-logo-wrap { width: 98vw; margin: 12px 0 10px; }
       .hero-logo { max-height: 150px; }
       .hero-actions .btn, .booking-actions .btn { width: 100%; }
@@ -844,6 +844,94 @@
     .admin-public-photos img{width:100%;aspect-ratio:4/3;object-fit:cover}
     @media(max-width:760px){.admin-grid{grid-template-columns:1fr}.admin-public-photos{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-shell{max-height:95vh;padding:16px}}
 
+  
+    /* VŸNTRA PRO+ ELITE 2.0 · FASE 1 / CINEMATIC EXPERIENCE */
+    .hero { min-height: max(1120px, 145svh); }
+    .hero::after {
+      content:""; position:absolute; inset:auto 0 0; height:48%;
+      pointer-events:none; z-index:-1;
+      background:linear-gradient(180deg,transparent 0%,rgba(10,9,8,.20) 24%,rgba(10,9,8,.82) 100%);
+    }
+    .hero-content { position:relative; isolation:isolate; }
+    .hero-content::before {
+      content:""; position:absolute; z-index:-1; pointer-events:none;
+      inset:32% -7vw -34px;
+      background:radial-gradient(ellipse at 50% 45%,rgba(10,9,8,.48),rgba(10,9,8,.10) 58%,transparent 78%);
+      filter:blur(10px);
+    }
+    .hero-logo-wrap { position:relative; }
+    .hero-logo-wrap::after {
+      content:""; position:absolute; left:15%; right:15%; bottom:-9px; height:1px;
+      background:linear-gradient(90deg,transparent,rgba(229,187,131,.75),rgba(255,113,56,.6),transparent);
+      opacity:.75; transform-origin:center; animation:signatureLine 5.5s ease-in-out infinite;
+    }
+    .hero-logo { animation:logoAura 7s ease-in-out infinite alternate; }
+    .hero-copy { max-width:650px; }
+    .hero-actions { margin-top:25px; }
+    .hero-socials { margin-top:22px; }
+    .hero-note { margin-top:24px; }
+    @keyframes logoAura {
+      from { filter:drop-shadow(0 16px 46px rgba(0,0,0,.95)) drop-shadow(0 0 22px rgba(255,113,56,.22)); }
+      to { filter:drop-shadow(0 18px 50px rgba(0,0,0,.98)) drop-shadow(0 0 38px rgba(255,113,56,.42)); }
+    }
+    @keyframes signatureLine { 0%,100% { opacity:.35; transform:scaleX(.72); } 50% { opacity:.9; transform:scaleX(1); } }
+
+    .next-release-panel {
+      position:relative; isolation:isolate; display:grid; grid-template-columns:minmax(180px,.8fr) 1.2fr;
+      align-items:center; gap:clamp(22px,4vw,52px); margin-top:22px; padding:clamp(22px,4vw,42px);
+      overflow:hidden; border:1px solid rgba(229,187,131,.25); border-radius:20px;
+      background:radial-gradient(circle at 15% 50%,rgba(255,113,56,.12),transparent 34%),linear-gradient(135deg,#17120f,#0d0c0b 65%,#17110d);
+      box-shadow:0 24px 70px rgba(0,0,0,.24);
+    }
+    .next-release-panel::after {
+      content:""; position:absolute; z-index:-1; width:360px; height:360px; right:-110px; top:-190px;
+      border:1px solid rgba(229,187,131,.16); border-radius:50%;
+      box-shadow:0 0 0 24px rgba(229,187,131,.025),0 0 0 52px rgba(229,187,131,.018);
+      animation:releaseOrbit 24s linear infinite;
+    }
+    .release-visual {
+      min-height:210px; display:grid; place-items:center; position:relative; overflow:hidden;
+      border:1px solid rgba(229,187,131,.2); border-radius:14px;
+      background:radial-gradient(circle,rgba(255,113,56,.22),transparent 45%),linear-gradient(145deg,#21150f,#080808);
+    }
+    .release-visual::before,.release-visual::after {
+      content:""; position:absolute; width:150px; height:150px; border:1px solid rgba(229,187,131,.38);
+      border-radius:50%; transform:rotateX(64deg); box-shadow:0 0 38px rgba(255,113,56,.12);
+    }
+    .release-visual::after { width:190px; height:190px; border-color:rgba(255,113,56,.25); transform:rotateX(64deg) rotateZ(55deg); }
+    .release-visual-word { position:relative; z-index:1; text-align:center; color:#f0c98e; font:800 clamp(1.5rem,3vw,2.5rem) Manrope,sans-serif; letter-spacing:.12em; text-shadow:0 0 28px rgba(255,113,56,.45); }
+    .release-visual-word span { display:block; margin-top:7px; color:#d5b58e; font:600 .56rem "JetBrains Mono",monospace; letter-spacing:.22em; }
+    .release-copy-block .kicker { display:block; margin-bottom:10px; }
+    .release-copy-block h3 { margin:0 0 10px; font:800 clamp(1.35rem,3vw,2.2rem)/1.12 Manrope,sans-serif; }
+    .release-copy-block p { max-width:580px; color:var(--muted); margin:0; }
+    .release-follow-links { display:flex; flex-wrap:wrap; gap:9px; margin-top:20px; }
+    .release-follow-links a {
+      display:inline-flex; align-items:center; min-height:36px; padding:7px 12px; border:1px solid rgba(229,187,131,.28);
+      border-radius:99px; color:#eee4d7; font:600 .66rem "JetBrains Mono",monospace; letter-spacing:.04em;
+      transition:background .2s,border-color .2s,transform .2s;
+    }
+    .release-follow-links a:hover { background:rgba(229,187,131,.09); border-color:var(--gold); transform:translateY(-2px); }
+    .gallery .photo { transition:transform .45s ease,border-color .35s ease,box-shadow .35s ease; }
+    .gallery .photo:hover { transform:translateY(-5px); border-color:rgba(229,187,131,.55); box-shadow:0 18px 42px rgba(0,0,0,.35); }
+    @keyframes releaseOrbit { to { transform:rotate(360deg); } }
+
+    @media(max-width:760px) {
+      .hero { min-height:1160px; }
+      .hero-content { padding-top:445px; }
+      .next-release-panel { grid-template-columns:1fr; }
+      .release-visual { min-height:175px; }
+    }
+    @media(max-width:420px) {
+      .hero { min-height:1190px; }
+      .hero-content { padding-top:430px; }
+      .hero-logo { max-height:132px; }
+      .hero-socials a { font-size:.6rem; padding:6px 9px; }
+    }
+    @media(prefers-reduced-motion:reduce) {
+      .hero-logo,.hero-logo-wrap::after,.next-release-panel::after { animation:none!important; }
+      .gallery .photo,.release-follow-links a { transition:none!important; }
+    }
+
   </style>
 </head>
 
@@ -1064,6 +1152,22 @@
           <article><small>01 / DJ SETS</small><strong>Sets & performances</strong><p>Seleção de apresentações e jornadas sonoras.</p><span class="status-live">OUÇA NOS CANAIS OFICIAIS</span></article>
           <article><small>02 / ORIGINALS</small><strong>Produções autorais</strong><p>Novidades serão anunciadas nos canais oficiais.</p><span class="status-soon">PRÓXIMOS CAPÍTULOS</span></article>
           <article><small>03 / REMIXES</small><strong>Remixes & edits</strong><p>Conteúdos publicados conforme disponibilidade e autorização.</p><span class="status-soon">ATUALIZAÇÕES EM BREVE</span></article>
+        </div>
+
+        <div class="next-release-panel" id="vyntra-new-releases">
+          <div class="release-visual" aria-label="Identidade visual da área de novos lançamentos">
+            <div class="release-visual-word">VŸNTRA<span>NEW RELEASES · COMING SOON</span></div>
+          </div>
+          <div class="release-copy-block">
+            <span class="kicker">05 / NEW MUSIC · RELEASE RADAR</span>
+            <h3>Novos capítulos. Uma nova frequência.</h3>
+            <p>Este espaço será dedicado aos próximos lançamentos de VŸNTRA: singles, produções autorais, remixes e novidades exclusivas. As capas, datas e links serão publicados aqui quando cada lançamento estiver confirmado.</p>
+            <div class="release-follow-links">
+              <a href="https://open.spotify.com/user/312x3w2he5zzjyfvc2hvtpg5il6e" target="_blank" rel="noopener noreferrer">SEGUIR NO SPOTIFY ↗</a>
+              <a href="https://soundcloud.com/vyntramusicoficial" target="_blank" rel="noopener noreferrer">SOUNDCLOUD ↗</a>
+              <a href="https://www.youtube.com/channel/UCicUCe-heCZ1z9FBTVhyo7Q" target="_blank" rel="noopener noreferrer">YOUTUBE ↗</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
