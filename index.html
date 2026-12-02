@@ -143,7 +143,7 @@
     }
     .hero-content {
       width: 100%; display: flex; flex-direction: column; align-items: center; text-align: center;
-      padding: 585px 0 82px; animation: rise .8s .1s both;
+      padding: 735px 0 82px; animation: rise .8s .1s both;
     }
     .eyebrow, .kicker {
       color: var(--gold); text-transform: uppercase; font: 600 .68rem "JetBrains Mono",monospace;
@@ -554,7 +554,7 @@
       .languages button { padding: 4px; font-size: .64rem; }
       .hero { min-height: 1080px; }
       .hero-photo { object-position: center 10%; }
-      .hero-content { padding: 465px 0 58px; }
+      .hero-content { padding: 575px 0 58px; }
       .hero-logo-wrap { width: 98vw; margin: 12px 0 10px; }
       .hero-logo { max-height: 150px; }
       .hero-actions .btn, .booking-actions .btn { width: 100%; }
@@ -931,6 +931,22 @@
       .hero-logo,.hero-logo-wrap::after,.next-release-panel::after { animation:none!important; }
       .gallery .photo,.release-follow-links a { transition:none!important; }
     }
+
+  
+    .admin-insights{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0}
+    .admin-metric{padding:16px;border:1px solid rgba(229,187,131,.24);border-radius:12px;background:linear-gradient(145deg,#211910,#100e0c)}
+    .admin-metric small{display:block;color:var(--muted);font:600 .62rem "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
+    .admin-metric strong{display:block;color:var(--gold);font:800 1.7rem Manrope,sans-serif;margin-top:7px}
+    .admin-wide{grid-column:1/-1}
+    .admin-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+    .admin-form-grid .full{grid-column:1/-1}
+    .admin-private-list{display:grid;gap:10px;margin-top:14px}
+    .admin-private-item{padding:14px;border:1px solid #e5bb8330;border-radius:10px;background:#ffffff06}
+    .admin-private-item strong{color:var(--gold);font-family:Manrope,sans-serif}
+    .admin-private-item p{margin:5px 0;color:#d8cec0;font-size:.78rem;line-height:1.6}
+    .admin-private-item button{margin:5px 6px 0 0}
+    .admin-callout{padding:13px 15px;border:1px solid #ff9b7650;border-radius:10px;background:#ff713810;color:#d9c7b5;font-size:.78rem;line-height:1.6}
+    @media(max-width:760px){.admin-insights{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-form-grid{grid-template-columns:1fr}.admin-form-grid .full{grid-column:auto}}
 
   </style>
 </head>
@@ -1514,6 +1530,29 @@
       </div>
     </section>
 
+    <section class="section pro-section" id="vyntra-experience" data-reveal>
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">VŸNTRA · SOUND IDENTITY</span>
+          <div>
+            <h2>Uma identidade sonora.<br><em style="color:var(--gold);font-style:normal">Diferentes atmosferas.</em></h2>
+            <p class="section-lead">Uma assinatura musical que conecta melodias, grooves e energia de pista. Explore as vertentes que fazem parte do universo VŸNTRA.</p>
+          </div>
+        </div>
+        <div class="pro-grid pro-grid-3">
+          <article class="pro-card"><span class="pro-index">01 / MELODIC</span><h3>Melodic Techno</h3><p>Melodias hipnóticas, camadas atmosféricas e intensidade emocional.</p></article>
+          <article class="pro-card"><span class="pro-index">02 / GROOVE</span><h3>House</h3><p>Grooves envolventes e uma condução musical conectada à pista.</p></article>
+          <article class="pro-card"><span class="pro-index">03 / RHYTHM</span><h3>Afro House</h3><p>Percussões orgânicas, textura rítmica e identidade sonora.</p></article>
+          <article class="pro-card"><span class="pro-index">04 / ENERGY</span><h3>Tech House</h3><p>Ritmos marcantes, dinâmica direta e energia de pista.</p></article>
+          <article class="pro-card glow-card" style="grid-column:span 2;justify-content:center">
+            <span class="pro-index">BOOKING · VŸNTRA</span><h3>Vamos criar a atmosfera da sua próxima noite?</h3>
+            <p>Apresente o conceito do evento e consulte a disponibilidade para booking.</p>
+            <a class="btn" href="#booking">Conversar sobre booking ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="booking" data-reveal>
       <div class="wrap">
         <div class="booking glow-card">
@@ -1614,8 +1653,52 @@
       </form>
       <div class="admin-dashboard" id="vyntraAdminDashboard" hidden>
         <p class="admin-intro">Gerencie os conteúdos abaixo e clique em salvar. Para fotos, use um endereço público de imagem (URL) ou um link direto de imagem do Google Drive com compartilhamento liberado.</p>
-        <div class="admin-grid">
+        <div class="admin-callout">CENTRAL PRIVADA · Os registros abaixo são administrativos e não aparecem no Presskit público. Nesta versão, os dados ficam armazenados somente neste navegador/dispositivo.</div>
+        <h3 style="color:var(--gold);margin:22px 0 8px">Visão geral da carreira</h3>
+        <div class="admin-insights" aria-live="polite">
+          <div class="admin-metric"><small>Visualizações registradas</small><strong id="metricViews">0</strong></div>
+          <div class="admin-metric"><small>Cliques em links</small><strong id="metricClicks">0</strong></div>
+          <div class="admin-metric"><small>Compartilhamentos</small><strong id="metricShares">0</strong></div>
+          <div class="admin-metric"><small>Bookings confirmados</small><strong id="metricBookings">0</strong></div>
+        </div>
+        <section class="admin-card" style="margin:12px 0 20px">
+          <h3>Atividade registrada neste navegador</h3>
+          <div id="analyticsBars" style="display:grid;gap:12px"></div>
+          <p class="admin-help">Os números são registros locais e não representam todos os acessos públicos. Para analytics reais, será necessário integrar o site a um serviço de métricas com backend.</p>
+          <div id="analyticsRecent" class="admin-private-list"></div>
+        </section>
+        <div class="admin-grid" style="grid-template-columns:1fr 1fr">
           <section class="admin-card">
+            <h3>04 · Registrar contratante / evento</h3>
+            <form class="admin-form" id="vyntraBookingRecordForm">
+              <div class="admin-form-grid">
+                <div><label for="crmClient">Contratante / responsável</label><input id="crmClient" required placeholder="Nome completo"></div>
+                <div><label for="crmPhone">Telefone / WhatsApp</label><input id="crmPhone" placeholder="(11) 99999-9999"></div>
+                <div><label for="crmEvent">Evento / estabelecimento</label><input id="crmEvent" required placeholder="Nome do evento ou club"></div>
+                <div><label for="crmCity">Cidade / endereço</label><input id="crmCity" placeholder="Cidade, local e endereço"></div>
+                <div><label for="crmDate">Data da apresentação</label><input id="crmDate" type="date" required></div>
+                <div><label for="crmArrival">Horário de chegada</label><input id="crmArrival" type="time"></div>
+                <div><label for="crmStart">Início do set</label><input id="crmStart" type="time"></div>
+                <div><label for="crmEnd">Término do set</label><input id="crmEnd" type="time"></div>
+                <div><label for="crmSoundcheck">Passagem de som</label><input id="crmSoundcheck" type="time"></div>
+                <div><label for="crmFee">Cachê fechado (R$)</label><input id="crmFee" type="number" min="0" step="0.01" placeholder="0,00"></div>
+                <div><label for="crmDeposit">Sinal recebido (R$)</label><input id="crmDeposit" type="number" min="0" step="0.01" placeholder="0,00"></div>
+                <div><label for="crmStatus">Status</label><select id="crmStatus"><option>Negociação</option><option selected>Confirmado</option><option>Realizado</option><option>Cancelado</option></select></div>
+                <div class="full"><label for="crmPackage">O que foi contratado</label><input id="crmPackage" placeholder="Ex.: apresentação DJ, duração, estrutura inclusa..."></div>
+                <div class="full"><label for="crmNotes">Observações / condições</label><textarea id="crmNotes" placeholder="Forma de pagamento, saldo, hospedagem, transporte, exigências..."></textarea></div>
+              </div>
+              <button class="btn" type="submit">Salvar contratação +</button>
+            </form>
+          </section>
+          <section class="admin-card">
+            <h3>05 · Agenda privada de apresentações</h3>
+            <p class="admin-help">Todos os contratos registrados aparecem aqui, com horários, cachê, status e saldo pendente.</p>
+            <div class="admin-private-list" id="vyntraBookingRecords"></div>
+          </section>
+        </div>
+        <div class="admin-grid">
+          <section class="admin-card admin-wide">
+            <h3>06 · Gestão de conteúdo público</h3>
             <h3>01 · Agenda de eventos</h3>
             <form class="admin-form" id="vyntraEventForm">
               <label for="vyntraEventName">Evento / club</label><input id="vyntraEventName" required placeholder="Ex.: Sunset Experience">
@@ -2471,165 +2554,59 @@
 (() => {
   const ADMIN_PASSWORDS = ["VYNTRA2026", "VYNTRA2026!"];
   const STORAGE_KEY = "vyntra_presskit_admin_v1";
+  const ANALYTICS_KEY = "vyntra_presskit_analytics_v1";
   const $ = id => document.getElementById(id);
-  const overlay = $("vyntraAdminOverlay");
-  const login = $("vyntraAdminLogin");
-  const dashboard = $("vyntraAdminDashboard");
-  const status = $("vyntraAdminStatus");
-  const emptyAgenda = $("agendaEmptyMessage");
-  let data = { events: [], photos: [], tracks: [] };
+  const overlay = $("vyntraAdminOverlay"), login = $("vyntraAdminLogin"), dashboard = $("vyntraAdminDashboard");
+  const status = $("vyntraAdminStatus"), emptyAgenda = $("agendaEmptyMessage");
+  let data = { events: [], photos: [], tracks: [], bookings: [] };
+  let analytics = { views: 0, clicks: 0, shares: 0, activity: [] };
+  const safeUrl = value => { try { const u = new URL(value); return ["http:","https:"].includes(u.protocol) ? u.href : ""; } catch (_) { return ""; } };
+  const normalizeImageUrl = value => { const url=safeUrl(value); if(!url)return ""; const m=url.match(/drive\.google\.com\/file\/d\/([^/]+)/)||url.match(/[?&]id=([^&]+)/); return m?`https://drive.google.com/uc?export=view&id=${encodeURIComponent(m[1])}`:url; };
+  const clean = value => String(value || "").trim();
+  const money = value => (Number(value)||0).toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+  const logActivity = (type, label) => { analytics.activity.unshift({type,label,date:new Date().toISOString()}); analytics.activity=analytics.activity.slice(0,100); localStorage.setItem(ANALYTICS_KEY,JSON.stringify(analytics)); };
+  function load(){
+    try{const x=JSON.parse(localStorage.getItem(STORAGE_KEY)||"{}");data={events:Array.isArray(x.events)?x.events:[],photos:Array.isArray(x.photos)?x.photos:[],tracks:Array.isArray(x.tracks)?x.tracks:[],bookings:Array.isArray(x.bookings)?x.bookings:[]};}catch(_){}
+    try{const a=JSON.parse(localStorage.getItem(ANALYTICS_KEY)||"{}");analytics={views:Number(a.views)||0,clicks:Number(a.clicks)||0,shares:Number(a.shares)||0,activity:Array.isArray(a.activity)?a.activity:[]};}catch(_){}
+  }
+  function save(message="Alterações salvas neste navegador."){localStorage.setItem(STORAGE_KEY,JSON.stringify(data));renderPublic();renderAdminLists();renderBookings();renderMetrics();if(status)status.textContent=message;}
+  function addListItem(container,title,detail,onRemove){const row=document.createElement("div");row.className="admin-list-item";const t=document.createElement("span");t.textContent=detail?`${title} · ${detail}`:title;const b=document.createElement("button");b.type="button";b.textContent="Excluir";b.addEventListener("click",onRemove);row.append(t,b);container.append(row);}
+  function renderAdminLists(){
+    [["vyntraEventList",data.events,x=>`${x.name} — ${x.date||"Data a confirmar"} / ${x.place||""}`],["vyntraPhotoList",data.photos,x=>x.name],["vyntraTrackList",data.tracks,x=>`${x.name} — ${x.platform||"Link"}`]].forEach(([id,items,label])=>{const box=$(id);if(!box)return;box.replaceChildren();items.forEach((x,i)=>addListItem(box,label(x),"",()=>{items.splice(i,1);save("Item removido.");}));if(!items.length){const p=document.createElement("p");p.className="admin-help";p.textContent="Nenhum item cadastrado ainda.";box.append(p);}});
+  }
+  function renderBookings(){
+    const box=$("vyntraBookingRecords");if(!box)return;box.replaceChildren();
+    const records=[...data.bookings].sort((a,b)=>(a.date||"").localeCompare(b.date||""));
+    records.forEach((b,i)=>{const card=document.createElement("article");card.className="admin-private-item";const title=document.createElement("strong");title.textContent=`${b.event} · ${b.date||"Data não definida"}`;const p=document.createElement("p");const balance=Math.max(0,(Number(b.fee)||0)-(Number(b.deposit)||0));p.textContent=`Contratante: ${b.client} · ${b.phone||"Sem telefone"}\nLocal: ${b.city||"A definir"}\nChegada: ${b.arrival||"—"} · Set: ${b.start||"—"}–${b.end||"—"} · Som: ${b.soundcheck||"—"}\nContratado: ${b.package||"Não informado"}\nStatus: ${b.status} · Cachê: ${money(b.fee)} · Sinal: ${money(b.deposit)} · Saldo: ${money(balance)}\nObservações: ${b.notes||"—"}`;p.style.whiteSpace="pre-line";const edit=document.createElement("button");edit.className="small-btn";edit.type="button";edit.textContent="Alterar status";edit.addEventListener("click",()=>{const v=prompt("Novo status: Negociação, Confirmado, Realizado ou Cancelado",b.status);if(v){b.status=clean(v);save("Status da contratação atualizado.");}});const del=document.createElement("button");del.className="small-btn";del.type="button";del.textContent="Excluir registro";del.addEventListener("click",()=>{if(confirm("Excluir este registro privado?")){data.bookings.splice(i,1);save("Registro excluído.");}});card.append(title,p,edit,del);box.append(card);});
+    if(!records.length){const p=document.createElement("p");p.className="admin-help";p.textContent="Nenhuma contratação registrada ainda.";box.append(p);}
+  }
+  function renderMetrics(){
+    const set=(id,v)=>{if($(id))$(id).textContent=String(v);};
+    set("metricViews",analytics.views);set("metricClicks",analytics.clicks);set("metricShares",analytics.shares);set("metricBookings",data.bookings.filter(x=>x.status==="Confirmado"||x.status==="Realizado").length);
+    const bars=$("analyticsBars");if(bars){bars.replaceChildren();const rows=[["Visualizações",analytics.views],["Cliques",analytics.clicks],["Compartilhamentos",analytics.shares]],max=Math.max(1,...rows.map(x=>x[1]));rows.forEach(([label,value])=>{const wrap=document.createElement("div");const line=document.createElement("div");line.style.cssText="display:flex;justify-content:space-between;color:#d9cfc1;font-size:.76rem;margin-bottom:5px";const name=document.createElement("span");name.textContent=label;const count=document.createElement("b");count.textContent=value;line.append(name,count);const track=document.createElement("div");track.style.cssText="height:9px;background:#ffffff12;border-radius:99px;overflow:hidden";const fill=document.createElement("div");fill.style.cssText=`height:100%;width:${Math.max(value?3:0,value/max*100)}%;background:linear-gradient(90deg,var(--gold),var(--magma));border-radius:99px`;track.append(fill);wrap.append(line,track);bars.append(wrap);});}
+    const recent=$("analyticsRecent");if(recent){recent.replaceChildren();analytics.activity.slice(0,5).forEach(a=>{const p=document.createElement("p");p.className="admin-help";p.textContent=`${new Date(a.date).toLocaleString("pt-BR")} · ${a.label}`;recent.append(p);});}
+  }
+  function renderPublic(){
+    const events=$("vyntraPublicEvents");if(events){events.replaceChildren();if(emptyAgenda)emptyAgenda.hidden=data.events.length>0;data.events.forEach(x=>{const c=document.createElement("article");c.className="admin-public-event";const n=document.createElement("strong");n.textContent=x.name;const d=document.createElement("span");d.textContent=[x.date,x.place].filter(Boolean).join(" · ");c.append(n,d);const u=safeUrl(x.url);if(u){const a=document.createElement("a");a.href=u;a.target="_blank";a.rel="noopener noreferrer";a.textContent="Mais informações ↗";c.append(a);}events.append(c);});}
+    const photos=$("vyntraPublicPhotos");if(photos){photos.replaceChildren();data.photos.forEach(x=>{const u=normalizeImageUrl(x.url);if(!u)return;const a=document.createElement("a");a.href=u;a.target="_blank";a.rel="noopener noreferrer";a.setAttribute("aria-label",x.name);const img=document.createElement("img");img.src=u;img.alt=x.name;img.loading="lazy";a.append(img);photos.append(a);});}
+    const tracks=$("vyntraPublicTracks");if(tracks){tracks.replaceChildren();data.tracks.forEach(x=>{const u=safeUrl(x.url);if(!u)return;const c=document.createElement("article");c.className="admin-public-track";const n=document.createElement("strong");n.textContent=x.name;const p=document.createElement("span");p.textContent=x.platform||"VŸNTRA · AUDIO";const a=document.createElement("a");a.href=u;a.target="_blank";a.rel="noopener noreferrer";a.textContent="Ouvir agora ↗";c.append(n,p,a);tracks.append(c);});}
+  }
+  function openPanel(){overlay.classList.add("open");document.body.classList.add("modal-open");login.hidden=false;dashboard.hidden=true;$("vyntraAdminPassword").value="";$("vyntraAdminLoginFeedback").textContent="";$("vyntraAdminPassword").focus();}
+  function closePanel(){overlay.classList.remove("open");document.body.classList.remove("modal-open");}
+  $("openVyntraAdmin")?.addEventListener("click",openPanel);$("closeVyntraAdmin")?.addEventListener("click",closePanel);overlay?.addEventListener("click",e=>{if(e.target===overlay)closePanel();});document.addEventListener("keydown",e=>{if(e.key==="Escape"&&overlay?.classList.contains("open"))closePanel();});
+  login?.addEventListener("submit",e=>{e.preventDefault();const pass=clean($("vyntraAdminPassword").value).toUpperCase();if(ADMIN_PASSWORDS.includes(pass)){login.hidden=true;dashboard.hidden=false;renderAdminLists();renderBookings();renderMetrics();$("vyntraAdminPassword").value="";}else{$("vyntraAdminLoginFeedback").textContent="Senha não reconhecida. Confira sua senha administrativa.";$("vyntraAdminPassword").value="";}});
+  $("vyntraAdminLogout")?.addEventListener("click",()=>{dashboard.hidden=true;login.hidden=false;$("vyntraAdminPassword").value="";});
+  $("vyntraEventForm")?.addEventListener("submit",e=>{e.preventDefault();const name=clean($("vyntraEventName").value),url=$("vyntraEventLink").value?safeUrl($("vyntraEventLink").value):"";if(!name||($("vyntraEventLink").value&&!url))return;data.events.push({name,date:clean($("vyntraEventDate").value),place:clean($("vyntraEventPlace").value),url});e.target.reset();save("Nova data publicada no Presskit.");});
+  $("vyntraPhotoForm")?.addEventListener("submit",e=>{e.preventDefault();const name=clean($("vyntraPhotoName").value),url=normalizeImageUrl($("vyntraPhotoUrl").value);if(!name||!url){status.textContent="Informe um nome e uma URL válida.";return;}data.photos.push({name,url});e.target.reset();save("Foto adicionada.");});
+  $("vyntraTrackForm")?.addEventListener("submit",e=>{e.preventDefault();const name=clean($("vyntraTrackName").value),url=safeUrl($("vyntraTrackUrl").value);if(!name||!url){status.textContent="Informe nome e link válido.";return;}data.tracks.push({name,platform:clean($("vyntraTrackPlatform").value),url});e.target.reset();save("Música / set adicionado.");});
+  $("vyntraBookingRecordForm")?.addEventListener("submit",e=>{e.preventDefault();const val=id=>clean($(id).value);const rec={client:val("crmClient"),phone:val("crmPhone"),event:val("crmEvent"),city:val("crmCity"),date:val("crmDate"),arrival:val("crmArrival"),start:val("crmStart"),end:val("crmEnd"),soundcheck:val("crmSoundcheck"),fee:Number(val("crmFee"))||0,deposit:Number(val("crmDeposit"))||0,status:val("crmStatus"),package:val("crmPackage"),notes:val("crmNotes"),createdAt:new Date().toISOString()};if(!rec.client||!rec.event||!rec.date)return;data.bookings.push(rec);logActivity("booking",`Booking registrado: ${rec.event}`);e.target.reset();$("crmStatus").value="Confirmado";save("Contratação registrada na agenda privada.");});
+  $("vyntraExportData")?.addEventListener("click",()=>{const blob=new Blob([JSON.stringify({ ...data, analytics },null,2)],{type:"application/json"});const u=URL.createObjectURL(blob),a=document.createElement("a");a.href=u;a.download="vyntra-backup-privado.json";a.click();URL.revokeObjectURL(u);});
+  $("vyntraImportData")?.addEventListener("change",async e=>{const f=e.target.files?.[0];if(!f)return;try{const x=JSON.parse(await f.text());if(!x||!Array.isArray(x.events)||!Array.isArray(x.photos)||!Array.isArray(x.tracks))throw Error();data={events:x.events,photos:x.photos,tracks:x.tracks,bookings:Array.isArray(x.bookings)?x.bookings:[]};if(x.analytics)analytics={views:Number(x.analytics.views)||0,clicks:Number(x.analytics.clicks)||0,shares:Number(x.analytics.shares)||0,activity:Array.isArray(x.analytics.activity)?x.analytics.activity:[]};save("Backup importado.");e.target.value="";}catch(_){status.textContent="Backup inválido ou incompatível.";}});
 
-  const safeUrl = value => {
-    try { const u = new URL(value); return ["http:","https:"].includes(u.protocol) ? u.href : ""; }
-    catch (_) { return ""; }
-  };
-  const normalizeImageUrl = value => {
-    const url = safeUrl(value);
-    if (!url) return "";
-    const match = url.match(/drive\.google\.com\/file\/d\/([^/]+)/) || url.match(/[?&]id=([^&]+)/);
-    return match ? `https://drive.google.com/uc?export=view&id=${encodeURIComponent(match[1])}` : url;
-  };
-  const escapeText = value => String(value || "").trim();
-  function load() {
-    try {
-      const stored = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
-      data = {
-        events: Array.isArray(stored.events) ? stored.events : [],
-        photos: Array.isArray(stored.photos) ? stored.photos : [],
-        tracks: Array.isArray(stored.tracks) ? stored.tracks : []
-      };
-    } catch (_) { data = { events: [], photos: [], tracks: [] }; }
-  }
-  function save(message = "Alterações salvas neste navegador.") {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
-    renderPublic();
-    renderAdminLists();
-    if (status) status.textContent = message;
-  }
-  function addListItem(container, title, detail, onRemove) {
-    const row = document.createElement("div");
-    row.className = "admin-list-item";
-    const text = document.createElement("span");
-    text.textContent = detail ? `${title} · ${detail}` : title;
-    const remove = document.createElement("button");
-    remove.type = "button"; remove.textContent = "Excluir";
-    remove.addEventListener("click", onRemove);
-    row.append(text, remove); container.appendChild(row);
-  }
-  function renderAdminLists() {
-    const groups = [
-      ["vyntraEventList", data.events, item => `${item.name} — ${item.date || "Data a confirmar"} / ${item.place || ""}`],
-      ["vyntraPhotoList", data.photos, item => item.name],
-      ["vyntraTrackList", data.tracks, item => `${item.name} — ${item.platform || "Link"}`]
-    ];
-    groups.forEach(([id, items, label]) => {
-      const box = $(id); if (!box) return; box.replaceChildren();
-      items.forEach((item, index) => addListItem(box, label(item), "", () => {
-        items.splice(index, 1); save("Item removido e alterações salvas.");
-      }));
-      if (!items.length) { const p = document.createElement("p"); p.className = "admin-help"; p.textContent = "Nenhum item cadastrado ainda."; box.appendChild(p); }
-    });
-  }
-  function renderPublic() {
-    const events = $("vyntraPublicEvents");
-    if (events) {
-      events.replaceChildren();
-      if (emptyAgenda) emptyAgenda.hidden = data.events.length > 0;
-      data.events.forEach(item => {
-        const card = document.createElement("article"); card.className = "admin-public-event";
-        const name = document.createElement("strong"); name.textContent = item.name;
-        const info = document.createElement("span"); info.textContent = [item.date, item.place].filter(Boolean).join(" · ");
-        card.append(name, info);
-        const url = safeUrl(item.url);
-        if (url) { const a = document.createElement("a"); a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = "Mais informações ↗"; card.appendChild(a); }
-        events.appendChild(card);
-      });
-    }
-    const photos = $("vyntraPublicPhotos");
-    if (photos) {
-      photos.replaceChildren();
-      data.photos.forEach(item => {
-        const url = normalizeImageUrl(item.url); if (!url) return;
-        const a = document.createElement("a"); a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer"; a.setAttribute("aria-label", item.name);
-        const img = document.createElement("img"); img.src = url; img.alt = item.name; img.loading = "lazy";
-        a.appendChild(img); photos.appendChild(a);
-      });
-    }
-    const tracks = $("vyntraPublicTracks");
-    if (tracks) {
-      tracks.replaceChildren();
-      data.tracks.forEach(item => {
-        const url = safeUrl(item.url); if (!url) return;
-        const card = document.createElement("article"); card.className = "admin-public-track";
-        const name = document.createElement("strong"); name.textContent = item.name;
-        const platform = document.createElement("span"); platform.textContent = item.platform || "VŸNTRA · AUDIO";
-        const a = document.createElement("a"); a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = "Ouvir agora ↗";
-        card.append(name, platform, a); tracks.appendChild(card);
-      });
-    }
-  }
-  function openPanel() {
-    overlay.classList.add("open"); document.body.classList.add("modal-open");
-    login.hidden = false; dashboard.hidden = true; $("vyntraAdminPassword").value = "";
-    $("vyntraAdminLoginFeedback").textContent = "";
-    $("vyntraAdminPassword").focus();
-  }
-  function closePanel() { overlay.classList.remove("open"); document.body.classList.remove("modal-open"); }
-  $("openVyntraAdmin")?.addEventListener("click", openPanel);
-  $("closeVyntraAdmin")?.addEventListener("click", closePanel);
-  overlay?.addEventListener("click", e => { if (e.target === overlay) closePanel(); });
-  document.addEventListener("keydown", e => { if (e.key === "Escape" && overlay?.classList.contains("open")) closePanel(); });
-  login?.addEventListener("submit", e => {
-    e.preventDefault();
-    const enteredPassword = String($("vyntraAdminPassword").value || "").trim().toUpperCase();
-    if (ADMIN_PASSWORDS.includes(enteredPassword)) {
-      login.hidden = true; dashboard.hidden = false; renderAdminLists();
-      $("vyntraAdminPassword").value = "";
-    } else {
-      $("vyntraAdminLoginFeedback").textContent = "Senha não reconhecida. Confira se digitou VYNTRA2026 (sem espaços).";
-      $("vyntraAdminPassword").value = ""; $("vyntraAdminPassword").focus();
-    }
-  });
-  $("vyntraAdminLogout")?.addEventListener("click", () => { dashboard.hidden = true; login.hidden = false; $("vyntraAdminPassword").value = ""; });
-  $("vyntraEventForm")?.addEventListener("submit", e => {
-    e.preventDefault();
-    const name = escapeText($("vyntraEventName").value); const url = $("vyntraEventLink").value ? safeUrl($("vyntraEventLink").value) : "";
-    if (!name || ($("vyntraEventLink").value && !url)) return;
-    data.events.push({name, date:escapeText($("vyntraEventDate").value), place:escapeText($("vyntraEventPlace").value), url});
-    e.target.reset(); save("Nova data publicada no press kit.");
-  });
-  $("vyntraPhotoForm")?.addEventListener("submit", e => {
-    e.preventDefault();
-    const name = escapeText($("vyntraPhotoName").value); const url = normalizeImageUrl($("vyntraPhotoUrl").value);
-    if (!name || !url) { status.textContent = "Informe um nome e uma URL válida (http/https)."; return; }
-    data.photos.push({name,url}); e.target.reset(); save("Nova foto adicionada à galeria.");
-  });
-  $("vyntraTrackForm")?.addEventListener("submit", e => {
-    e.preventDefault();
-    const name = escapeText($("vyntraTrackName").value); const url = safeUrl($("vyntraTrackUrl").value);
-    if (!name || !url) { status.textContent = "Informe o nome e um link válido (http/https)."; return; }
-    data.tracks.push({name,platform:escapeText($("vyntraTrackPlatform").value),url});
-    e.target.reset(); save("Nova música / set adicionado.");
-  });
-  $("vyntraExportData")?.addEventListener("click", () => {
-    const blob = new Blob([JSON.stringify(data,null,2)], {type:"application/json"});
-    const url = URL.createObjectURL(blob); const a = document.createElement("a");
-    a.href = url; a.download = "vyntra-presskit-backup.json"; a.click(); URL.revokeObjectURL(url);
-  });
-  $("vyntraImportData")?.addEventListener("change", async e => {
-    const file = e.target.files?.[0]; if (!file) return;
-    try {
-      const imported = JSON.parse(await file.text());
-      if (!imported || !Array.isArray(imported.events) || !Array.isArray(imported.photos) || !Array.isArray(imported.tracks)) throw new Error("Formato inválido");
-      data = {
-        events: imported.events.filter(x => x && typeof x.name === "string"),
-        photos: imported.photos.filter(x => x && typeof x.name === "string" && safeUrl(x.url)),
-        tracks: imported.tracks.filter(x => x && typeof x.name === "string" && safeUrl(x.url))
-      };
-      save("Backup importado com sucesso."); e.target.value = "";
-    } catch (_) { status.textContent = "Não foi possível importar. Confira se o arquivo é um backup VŸNTRA válido."; }
-  });
-  load(); renderPublic();
+  load();renderPublic();renderMetrics();
+  // Métricas locais: úteis para testar a navegação neste navegador, não representam todos os visitantes.
+  if(!sessionStorage.getItem("vyntra_view_counted")){analytics.views++;sessionStorage.setItem("vyntra_view_counted","1");logActivity("view","Abertura do Presskit");}
+  document.addEventListener("click",e=>{const a=e.target.closest("a,button");if(!a)return;const id=a.id||"",label=(a.textContent||a.getAttribute("aria-label")||a.href||"").trim().slice(0,90);if(id==="shareOpen"||id==="copyPresskit"||id==="sharePresskit"){analytics.shares++;logActivity("share",label||"Compartilhamento");}else if(a.tagName==="A"&&(a.href.startsWith("http")||["#booking","#musica"].includes(a.getAttribute("href")))){analytics.clicks++;logActivity("click",label||a.href);}localStorage.setItem(ANALYTICS_KEY,JSON.stringify(analytics));renderMetrics();},true);
 })();
 </script>
 
