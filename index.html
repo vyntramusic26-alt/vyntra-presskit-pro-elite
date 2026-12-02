@@ -4,15 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0908">
-  <meta name="description" content="VŸNTRA — PRO+ ELITE 2.0. DJ e produtor de música eletrônica de Santo André, SP. Electronic Press Kit oficial.">
+  <meta name="description" content="VŸNTRA — ULTIMATE 4.0 OFFLINE. DJ e produtor de música eletrônica de Santo André, SP. Electronic Press Kit oficial.">
   <meta property="og:title" content="VŸNTRA — Electronic Press Kit">
   <meta property="og:description" content="Melodic Techno, House, Afro House e Tech House. Booking, música e materiais oficiais.">
   <meta property="og:type" content="website">
-  <title>VŸNTRA — PRO+ ELITE 2.0 | Electronic Press Kit</title>
+  <title>VŸNTRA — ULTIMATE 4.0 | Electronic Press Kit</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -948,6 +945,32 @@
     .admin-callout{padding:13px 15px;border:1px solid #ff9b7650;border-radius:10px;background:#ff713810;color:#d9c7b5;font-size:.78rem;line-height:1.6}
     @media(max-width:760px){.admin-insights{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-form-grid{grid-template-columns:1fr}.admin-form-grid .full{grid-column:auto}}
 
+
+
+    /* ULTIMATE 4.0 — career management modules */
+    .career-modules{margin:24px 0;display:grid;gap:18px}
+    .career-modules h3{color:var(--gold);margin:0 0 12px}
+    .career-module-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .career-module{background:rgba(255,255,255,.025);border:1px solid rgba(212,175,112,.2);border-radius:14px;padding:18px;min-width:0}
+    .career-module.full{grid-column:1/-1}
+    .career-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .career-form label{display:grid;gap:5px;color:#cfc4b4;font-size:.78rem}
+    .career-form input,.career-form select,.career-form textarea{width:100%;min-width:0;background:#11100f;color:#f5eee4;border:1px solid #514637;border-radius:8px;padding:10px;font:inherit}
+    .career-form textarea{min-height:74px;resize:vertical}
+    .career-form .span2{grid-column:1/-1}
+    .career-form button{grid-column:1/-1;justify-self:start}
+    .career-list{display:grid;gap:9px;margin-top:14px}
+    .career-item{border:1px solid #ffffff18;background:#ffffff06;border-radius:10px;padding:12px;display:grid;gap:7px}
+    .career-item strong{color:#f5e8d4}
+    .career-item p{margin:0;color:#c9beb0;font-size:.82rem;white-space:pre-wrap;overflow-wrap:anywhere}
+    .career-item .item-actions{display:flex;gap:7px;flex-wrap:wrap}
+    .career-item button,.career-item a{font-size:.75rem}
+    .career-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:12px 0}
+    .career-kpi{padding:12px;border:1px solid #ffffff18;border-radius:10px;background:#ffffff07}
+    .career-kpi small{display:block;color:#b9aa96;font-size:.7rem}.career-kpi b{display:block;color:var(--gold);font-size:1.15rem;margin-top:5px}
+    .career-note{font-size:.76rem;color:#b9ad9e;line-height:1.6}
+    @media(max-width:760px){.career-module-grid,.career-form{grid-template-columns:1fr}.career-module.full,.career-form .span2{grid-column:auto}.career-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
   </style>
 </head>
 
@@ -1626,7 +1649,7 @@
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <span>© <span id="year"></span> VŸNTRA · Electronic Press Kit</span>
+      <span>© <span id="year"></span> VŸNTRA · ULTIMATE 4.0 · Offline HTML</span>
       <div class="footer-tools">
         <button class="admin-launch" id="openVyntraAdmin" type="button">Área do artista · Admin ↗</button>
         <button class="small-btn" id="toggleContrast" type="button" aria-pressed="false">Contraste+</button>
@@ -1640,12 +1663,13 @@
   <div class="admin-overlay" id="vyntraAdminOverlay" role="dialog" aria-modal="true" aria-labelledby="vyntraAdminTitle">
     <div class="admin-shell">
       <div class="admin-top">
-        <div><span class="kicker">VŸNTRA · PRIVATE CONTROL CENTER</span><h2 id="vyntraAdminTitle">Painel do artista.</h2><p class="admin-intro">Atualize agenda, fotos e músicas do press kit. As alterações ficam salvas neste navegador.</p></div>
+        <div><span class="kicker">VŸNTRA · ULTIMATE 4.0 PRIVATE CAREER OS · OFFLINE</span><h2 id="vyntraAdminTitle">Painel do artista.</h2><p class="admin-intro">ULTIMATE 4.0 · Gestão integrada da carreira: contatos, propostas, contratos, financeiro, tarefas, agenda e materiais. Seus dados ficam salvos localmente neste navegador/dispositivo.</p></div>
         <button class="admin-close" id="closeVyntraAdmin" type="button" aria-label="Fechar painel">×</button>
       </div>
       <form class="admin-login" id="vyntraAdminLogin">
         <h3>Acesso administrativo</h3>
-        <p class="admin-intro">Entre com sua senha para gerenciar os conteúdos públicos do VŸNTRA.</p>
+        <p class="admin-intro">Entre com a chave local do painel para organizar os dados neste navegador. Esta trava é apenas de conveniência: um arquivo HTML offline não oferece autenticação segura.</p>
+        <div class="admin-callout">EDIÇÃO OFFLINE · Não precisa de domínio, hospedagem ou conta externa para abrir e usar este arquivo. Os dados ficam neste navegador; use Exportar backup para guardar uma cópia e Importar para restaurá-la em outro dispositivo.</div>
         <label for="vyntraAdminPassword">Senha do administrador</label>
         <input id="vyntraAdminPassword" type="password" autocomplete="current-password" placeholder="Digite sua senha" required>
         <button class="btn" type="submit">Desbloquear painel ↗</button>
@@ -1653,8 +1677,8 @@
       </form>
       <div class="admin-dashboard" id="vyntraAdminDashboard" hidden>
         <p class="admin-intro">Gerencie os conteúdos abaixo e clique em salvar. Para fotos, use um endereço público de imagem (URL) ou um link direto de imagem do Google Drive com compartilhamento liberado.</p>
-        <div class="admin-callout">CENTRAL PRIVADA · Os registros abaixo são administrativos e não aparecem no Presskit público. Nesta versão, os dados ficam armazenados somente neste navegador/dispositivo.</div>
-        <h3 style="color:var(--gold);margin:22px 0 8px">Visão geral da carreira</h3>
+        <div class="admin-callout">CENTRAL PRIVADA · Os registros abaixo são administrativos e não aparecem no Presskit público. Os dados ficam armazenados somente neste navegador/dispositivo; a senha é visível no código-fonte e não protege dados contra acesso técnico.</div>
+        <h3 style="color:var(--gold);margin:22px 0 8px">Visão geral · métricas locais deste dispositivo</h3>
         <div class="admin-insights" aria-live="polite">
           <div class="admin-metric"><small>Visualizações registradas</small><strong id="metricViews">0</strong></div>
           <div class="admin-metric"><small>Cliques em links</small><strong id="metricClicks">0</strong></div>
@@ -1730,6 +1754,84 @@
             <div class="admin-list" id="vyntraTrackList"></div>
           </section>
         </div>
+        <section class="career-modules" aria-label="Gestão integrada da carreira">
+          <div><h3>ULTIMATE 4.0 · Career Management</h3><p class="career-note">Central de operação da carreira. Registros privados salvos neste navegador. Use o backup para transportar os dados.</p></div>
+          <div class="career-kpis">
+            <div class="career-kpi"><small>Contatos / contratantes</small><b id="kpiContacts">0</b></div>
+            <div class="career-kpi"><small>Propostas abertas</small><b id="kpiProposals">0</b></div>
+            <div class="career-kpi"><small>Receitas registradas</small><b id="kpiIncome">R$ 0</b></div>
+            <div class="career-kpi"><small>Tarefas pendentes</small><b id="kpiTasks">0</b></div>
+          </div>
+          <div class="career-module-grid">
+            <section class="career-module"><h3>07 · CRM de contratantes</h3>
+              <form class="career-form" id="careerContactForm">
+                <label>Nome / empresa<input id="ccName" required placeholder="Club, produtor ou contratante"></label>
+                <label>Responsável<input id="ccPerson" placeholder="Nome do contato"></label>
+                <label>WhatsApp / telefone<input id="ccPhone" placeholder="+55 11 ..."></label>
+                <label>E-mail<input id="ccEmail" type="email" placeholder="booking@..."></label>
+                <label>Cidade / região<input id="ccCity" placeholder="São Paulo / ABC / litoral"></label>
+                <label>Perfil<select id="ccType"><option>Club / balada</option><option>Festival / evento</option><option>Rooftop / bar</option><option>Beach club</option><option>Produtor / agência</option><option>Outro</option></select></label>
+                <label class="span2">Próximo passo / observações<textarea id="ccNotes" placeholder="Último contato, interesse, follow-up..."></textarea></label>
+                <button class="btn" type="submit">Salvar contato +</button>
+              </form><div class="career-list" id="careerContacts"></div>
+            </section>
+            <section class="career-module"><h3>08 · Propostas comerciais</h3>
+              <form class="career-form" id="careerProposalForm">
+                <label>Contratante<input id="cpClient" required placeholder="Nome / empresa"></label>
+                <label>Evento<input id="cpEvent" required placeholder="Nome do evento"></label>
+                <label>Data prevista<input id="cpDate" type="date"></label>
+                <label>Cidade / local<input id="cpPlace" placeholder="Local e cidade"></label>
+                <label>Cachê proposto (R$)<input id="cpFee" type="number" min="0" step="0.01"></label>
+                <label>Validade da proposta<input id="cpValid" type="date"></label>
+                <label>Status<select id="cpStatus"><option>Rascunho</option><option>Enviada</option><option>Em negociação</option><option>Aprovada</option><option>Recusada</option></select></label>
+                <label>Pacote / duração<input id="cpPackage" placeholder="Ex.: DJ set · 2 horas"></label>
+                <label class="span2">Condições<textarea id="cpTerms" placeholder="Pagamento, transporte, hospedagem, estrutura, cancelamento..."></textarea></label>
+                <button class="btn" type="submit">Criar proposta +</button>
+              </form><div class="career-list" id="careerProposals"></div>
+            </section>
+            <section class="career-module"><h3>09 · Financeiro da carreira</h3>
+              <form class="career-form" id="careerFinanceForm">
+                <label>Descrição<input id="cfDesc" required placeholder="Cachê, transporte, produção..."></label>
+                <label>Tipo<select id="cfType"><option>Receita</option><option>Despesa</option></select></label>
+                <label>Valor (R$)<input id="cfAmount" type="number" min="0" step="0.01" required></label>
+                <label>Data<input id="cfDate" type="date" required></label>
+                <label>Categoria<input id="cfCategory" placeholder="Booking, marketing, equipamento..."></label>
+                <label>Status<select id="cfStatus"><option>Pago / recebido</option><option>Pendente</option></select></label>
+                <label class="span2">Observações<input id="cfNotes" placeholder="Forma de pagamento, referência, comprovante..."></label>
+                <button class="btn" type="submit">Lançar movimentação +</button>
+              </form><div class="career-list" id="careerFinance"></div>
+            </section>
+            <section class="career-module"><h3>10 · Tarefas e follow-ups</h3>
+              <form class="career-form" id="careerTaskForm">
+                <label>Tarefa<input id="ctTitle" required placeholder="Retornar contato, enviar release..."></label>
+                <label>Prazo<input id="ctDue" type="date"></label>
+                <label>Prioridade<select id="ctPriority"><option>Normal</option><option>Alta</option><option>Urgente</option></select></label>
+                <label>Categoria<select id="ctCategory"><option>Booking</option><option>Marketing</option><option>Produção musical</option><option>Conteúdo</option><option>Administrativo</option></select></label>
+                <label class="span2">Detalhes<input id="ctDetails" placeholder="Próxima ação / contexto"></label>
+                <button class="btn" type="submit">Adicionar tarefa +</button>
+              </form><div class="career-list" id="careerTasks"></div>
+            </section>
+            <section class="career-module"><h3>11 · Contratos e documentos</h3>
+              <form class="career-form" id="careerContractForm">
+                <label>Contratante<input id="cdClient" required placeholder="Nome / empresa"></label>
+                <label>Evento<input id="cdEvent" required placeholder="Nome do evento"></label>
+                <label>Data do evento<input id="cdDate" type="date"></label>
+                <label>Valor acordado (R$)<input id="cdFee" type="number" min="0" step="0.01"></label>
+                <label class="span2">Condições e cláusulas<textarea id="cdTerms" placeholder="Escopo, duração, pagamento, cancelamento, responsabilidades..."></textarea></label>
+                <button class="btn" type="submit">Criar registro de contrato +</button>
+              </form><div class="career-list" id="careerContracts"></div>
+              <p class="career-note">Gera um documento-base para revisão e impressão. Não substitui análise jurídica nem assinatura eletrônica certificada.</p>
+            </section>
+            <section class="career-module"><h3>12 · Notas estratégicas</h3>
+              <form class="career-form" id="careerNoteForm">
+                <label>Título<input id="cnTitle" required placeholder="Plano de lançamento, ideia, reunião..."></label>
+                <label>Categoria<select id="cnCategory"><option>Estratégia</option><option>Reunião</option><option>Marketing</option><option>Produção musical</option><option>Financeiro</option><option>Outro</option></select></label>
+                <label class="span2">Anotações<textarea id="cnBody" required placeholder="Registre ideias, decisões e próximos passos..."></textarea></label>
+                <button class="btn" type="submit">Salvar nota +</button>
+              </form><div class="career-list" id="careerNotes"></div>
+            </section>
+          </div>
+        </section>
         <div class="admin-toolbar">
           <div><strong style="color:var(--gold)">Backup dos conteúdos</strong><p class="admin-help">Exporte seus dados para guardar uma cópia ou importe um backup em outro navegador.</p></div>
           <div class="admin-actions">
@@ -2558,7 +2660,7 @@
   const $ = id => document.getElementById(id);
   const overlay = $("vyntraAdminOverlay"), login = $("vyntraAdminLogin"), dashboard = $("vyntraAdminDashboard");
   const status = $("vyntraAdminStatus"), emptyAgenda = $("agendaEmptyMessage");
-  let data = { events: [], photos: [], tracks: [], bookings: [] };
+  let data = { events: [], photos: [], tracks: [], bookings: [], contacts: [], proposals: [], finance: [], tasks: [], contracts: [], notes: [] };
   let analytics = { views: 0, clicks: 0, shares: 0, activity: [] };
   const safeUrl = value => { try { const u = new URL(value); return ["http:","https:"].includes(u.protocol) ? u.href : ""; } catch (_) { return ""; } };
   const normalizeImageUrl = value => { const url=safeUrl(value); if(!url)return ""; const m=url.match(/drive\.google\.com\/file\/d\/([^/]+)/)||url.match(/[?&]id=([^&]+)/); return m?`https://drive.google.com/uc?export=view&id=${encodeURIComponent(m[1])}`:url; };
@@ -2566,10 +2668,10 @@
   const money = value => (Number(value)||0).toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
   const logActivity = (type, label) => { analytics.activity.unshift({type,label,date:new Date().toISOString()}); analytics.activity=analytics.activity.slice(0,100); localStorage.setItem(ANALYTICS_KEY,JSON.stringify(analytics)); };
   function load(){
-    try{const x=JSON.parse(localStorage.getItem(STORAGE_KEY)||"{}");data={events:Array.isArray(x.events)?x.events:[],photos:Array.isArray(x.photos)?x.photos:[],tracks:Array.isArray(x.tracks)?x.tracks:[],bookings:Array.isArray(x.bookings)?x.bookings:[]};}catch(_){}
+    try{const x=JSON.parse(localStorage.getItem(STORAGE_KEY)||"{}");data={events:Array.isArray(x.events)?x.events:[],photos:Array.isArray(x.photos)?x.photos:[],tracks:Array.isArray(x.tracks)?x.tracks:[],bookings:Array.isArray(x.bookings)?x.bookings:[],contacts:Array.isArray(x.contacts)?x.contacts:[],proposals:Array.isArray(x.proposals)?x.proposals:[],finance:Array.isArray(x.finance)?x.finance:[],tasks:Array.isArray(x.tasks)?x.tasks:[],contracts:Array.isArray(x.contracts)?x.contracts:[],notes:Array.isArray(x.notes)?x.notes:[]};}catch(_){}
     try{const a=JSON.parse(localStorage.getItem(ANALYTICS_KEY)||"{}");analytics={views:Number(a.views)||0,clicks:Number(a.clicks)||0,shares:Number(a.shares)||0,activity:Array.isArray(a.activity)?a.activity:[]};}catch(_){}
   }
-  function save(message="Alterações salvas neste navegador."){localStorage.setItem(STORAGE_KEY,JSON.stringify(data));renderPublic();renderAdminLists();renderBookings();renderMetrics();if(status)status.textContent=message;}
+  function save(message="Alterações salvas neste navegador."){localStorage.setItem(STORAGE_KEY,JSON.stringify(data));renderPublic();renderAdminLists();renderBookings();renderMetrics();renderCareer();if(status)status.textContent=message;}
   function addListItem(container,title,detail,onRemove){const row=document.createElement("div");row.className="admin-list-item";const t=document.createElement("span");t.textContent=detail?`${title} · ${detail}`:title;const b=document.createElement("button");b.type="button";b.textContent="Excluir";b.addEventListener("click",onRemove);row.append(t,b);container.append(row);}
   function renderAdminLists(){
     [["vyntraEventList",data.events,x=>`${x.name} — ${x.date||"Data a confirmar"} / ${x.place||""}`],["vyntraPhotoList",data.photos,x=>x.name],["vyntraTrackList",data.tracks,x=>`${x.name} — ${x.platform||"Link"}`]].forEach(([id,items,label])=>{const box=$(id);if(!box)return;box.replaceChildren();items.forEach((x,i)=>addListItem(box,label(x),"",()=>{items.splice(i,1);save("Item removido.");}));if(!items.length){const p=document.createElement("p");p.className="admin-help";p.textContent="Nenhum item cadastrado ainda.";box.append(p);}});
@@ -2591,17 +2693,54 @@
     const photos=$("vyntraPublicPhotos");if(photos){photos.replaceChildren();data.photos.forEach(x=>{const u=normalizeImageUrl(x.url);if(!u)return;const a=document.createElement("a");a.href=u;a.target="_blank";a.rel="noopener noreferrer";a.setAttribute("aria-label",x.name);const img=document.createElement("img");img.src=u;img.alt=x.name;img.loading="lazy";a.append(img);photos.append(a);});}
     const tracks=$("vyntraPublicTracks");if(tracks){tracks.replaceChildren();data.tracks.forEach(x=>{const u=safeUrl(x.url);if(!u)return;const c=document.createElement("article");c.className="admin-public-track";const n=document.createElement("strong");n.textContent=x.name;const p=document.createElement("span");p.textContent=x.platform||"VŸNTRA · AUDIO";const a=document.createElement("a");a.href=u;a.target="_blank";a.rel="noopener noreferrer";a.textContent="Ouvir agora ↗";c.append(n,p,a);tracks.append(c);});}
   }
+  const esc = value => String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const uid = () => (crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random().toString(16).slice(2));
+  function renderCareer(){
+    const list=(id,items,renderer)=>{const el=$(id);if(!el)return;el.replaceChildren();if(!items.length){const p=document.createElement("p");p.className="career-note";p.textContent="Nenhum registro cadastrado.";el.append(p);return;}items.slice().reverse().forEach(item=>{const node=document.createElement("article");node.className="career-item";node.innerHTML=renderer(item);const actions=node.querySelector(".item-actions");if(actions){actions.querySelectorAll("button[data-action]").forEach(btn=>btn.addEventListener("click",()=>{const kind=btn.dataset.kind,idx=data[kind].findIndex(x=>x.id===btn.dataset.id);if(idx<0)return;if(btn.dataset.action==="delete"){if(confirm("Excluir este registro?")){data[kind].splice(idx,1);save("Registro excluído.");}}else if(btn.dataset.action==="toggle"){data[kind][idx].done=!data[kind][idx].done;save("Tarefa atualizada.");}else if(btn.dataset.action==="status"){const next=prompt("Atualize o status:",data[kind][idx].status||"");if(next){data[kind][idx].status=clean(next);save("Status atualizado.");}}else if(btn.dataset.action==="doc"){downloadText(btn.dataset.filename||"documento-vyntra.txt",btn.dataset.content||"");}else if(btn.dataset.action==="printdoc"){printDocument(btn.dataset.title||"Documento VŸNTRA",btn.dataset.content||"");}}));}el.append(node);});};
+    list("careerContacts",data.contacts,x=>`<strong>${esc(x.name)} · ${esc(x.type)}</strong><p>Responsável: ${esc(x.person||"—")} | WhatsApp: ${esc(x.phone||"—")} | E-mail: ${esc(x.email||"—")}
+${esc(x.city||"")}
+${esc(x.notes||"")}</p><div class="item-actions"><button class="small-btn" data-kind="contacts" data-id="${x.id}" data-action="delete">Excluir</button></div>`);
+    list("careerProposals",data.proposals,x=>`<strong>${esc(x.event)} · ${esc(x.client)}</strong><p>Data: ${esc(x.date||"A definir")} · ${esc(x.place||"")}
+Cachê: ${money(x.fee)} · Status: ${esc(x.status)} · Validade: ${esc(x.valid||"—")}
+Pacote: ${esc(x.package||"—")}
+Condições: ${esc(x.terms||"—")}</p><div class="item-actions"><button class="small-btn" data-kind="proposals" data-id="${x.id}" data-action="printdoc" data-title="Proposta comercial VŸNTRA" data-content="${esc(proposalText(x))}">Imprimir / salvar PDF</button><button class="small-btn" data-kind="proposals" data-id="${x.id}" data-action="doc" data-filename="Proposta_VYNTRA_${esc(x.event).replace(/[^a-z0-9]/gi,'_')}.txt" data-content="${esc(proposalText(x))}">Exportar TXT</button><button class="small-btn" data-kind="proposals" data-id="${x.id}" data-action="status">Alterar status</button><button class="small-btn" data-kind="proposals" data-id="${x.id}" data-action="delete">Excluir</button></div>`);
+    list("careerFinance",data.finance,x=>`<strong>${esc(x.type)} · ${esc(x.desc)}</strong><p>${esc(x.date)} · ${esc(x.category||"Geral")} · ${money(x.amount)} · ${esc(x.status)}
+${esc(x.notes||"")}</p><div class="item-actions"><button class="small-btn" data-kind="finance" data-id="${x.id}" data-action="delete">Excluir lançamento</button></div>`);
+    list("careerTasks",data.tasks,x=>`<strong>${x.done?"✓ ":""}${esc(x.title)} · ${esc(x.priority)}</strong><p>Prazo: ${esc(x.due||"Sem prazo")} · ${esc(x.category)}
+${esc(x.details||"")}</p><div class="item-actions"><button class="small-btn" data-kind="tasks" data-id="${x.id}" data-action="toggle">${x.done?"Reabrir":"Concluir"}</button><button class="small-btn" data-kind="tasks" data-id="${x.id}" data-action="delete">Excluir</button></div>`);
+    list("careerContracts",data.contracts,x=>`<strong>${esc(x.event)} · ${esc(x.client)}</strong><p>Data: ${esc(x.date||"A definir")} · Valor: ${money(x.fee)}
+Condições: ${esc(x.terms||"A definir")}</p><div class="item-actions"><button class="small-btn" data-kind="contracts" data-id="${x.id}" data-action="printdoc" data-title="Documento-base de contratação artística" data-content="${esc(contractText(x))}">Imprimir / salvar PDF</button><button class="small-btn" data-kind="contracts" data-id="${x.id}" data-action="doc" data-filename="Contrato_Base_VYNTRA_${esc(x.event).replace(/[^a-z0-9]/gi,'_')}.txt" data-content="${esc(contractText(x))}">Exportar TXT</button><button class="small-btn" data-kind="contracts" data-id="${x.id}" data-action="delete">Excluir</button></div>`);
+    list("careerNotes",data.notes,x=>`<strong>${esc(x.title)} · ${esc(x.category)}</strong><p>${esc(x.body)}
+${new Date(x.createdAt).toLocaleString("pt-BR")}</p><div class="item-actions"><button class="small-btn" data-kind="notes" data-id="${x.id}" data-action="delete">Excluir</button></div>`);
+    const income=data.finance.filter(x=>x.type==="Receita").reduce((a,x)=>a+(Number(x.amount)||0),0),pending=data.tasks.filter(x=>!x.done).length;
+    if($("kpiContacts"))$("kpiContacts").textContent=data.contacts.length;
+    if($("kpiProposals"))$("kpiProposals").textContent=data.proposals.filter(x=>["Enviada","Em negociação","Rascunho"].includes(x.status)).length;
+    if($("kpiIncome"))$("kpiIncome").textContent=money(income);
+    if($("kpiTasks"))$("kpiTasks").textContent=pending;
+  }
+  function proposalText(x){return `VŸNTRA — PROPOSTA COMERCIAL\n\nContratante: ${x.client}\nEvento: ${x.event}\nData: ${x.date||"A definir"}\nLocal: ${x.place||"A definir"}\nCachê proposto: ${money(x.fee)}\nValidade: ${x.valid||"A definir"}\nPacote: ${x.package||"A definir"}\nStatus interno: ${x.status}\n\nCONDIÇÕES\n${x.terms||"A alinhar entre as partes."}\n\nBooking: vyntramusic26@gmail.com\nDocumento gerado localmente para revisão.`;}
+  function contractText(x){return `MINUTA / DOCUMENTO-BASE DE CONTRATAÇÃO ARTÍSTICA — VŸNTRA\n\nCONTRATANTE: ${x.client}\nARTISTA: VŸNTRA\nEVENTO: ${x.event}\nDATA: ${x.date||"A definir"}\nVALOR: ${money(x.fee)}\n\nCONDIÇÕES COMERCIAIS E OPERACIONAIS\n${x.terms||"A definir entre as partes."}\n\nAs partes deverão revisar e completar dados cadastrais, prazos, responsabilidades, cancelamento, forma de pagamento e assinaturas antes de utilizar este documento.\n\nBooking: vyntramusic26@gmail.com\nDocumento-base gerado offline; não constitui assinatura eletrônica.`;}
+  function downloadText(filename,content){const blob=new Blob([content],{type:"text/plain;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+  function printDocument(title,content){const w=window.open("","_blank");if(!w){alert("O navegador bloqueou a janela. Permita pop-ups para imprimir o documento.");return;}const safe=esc(content).replace(/\n/g,"<br>");w.document.write(`<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>${esc(title)}</title><style>body{font:14px/1.7 Arial,sans-serif;color:#171717;max-width:820px;margin:48px auto;padding:0 28px}h1{font-size:22px;letter-spacing:2px;border-bottom:2px solid #b38b4b;padding-bottom:14px}p{white-space:normal}.print{position:fixed;right:20px;top:20px;padding:10px 16px;background:#171717;color:white;border:0;border-radius:6px;cursor:pointer}@media print{.print{display:none}body{margin:20px auto}}</style><body><button class="print" onclick="window.print()">Imprimir / Salvar PDF</button><h1>${esc(title)}</h1><p>${safe}</p></body></html>`);w.document.close();}
+  function bindForm(id,handler){$(id)?.addEventListener("submit",e=>{e.preventDefault();handler();e.target.reset();save("Registro salvo localmente.");});}
+  bindForm("careerContactForm",()=>data.contacts.push({id:uid(),name:clean($("ccName").value),person:clean($("ccPerson").value),phone:clean($("ccPhone").value),email:clean($("ccEmail").value),city:clean($("ccCity").value),type:clean($("ccType").value),notes:clean($("ccNotes").value)}));
+  bindForm("careerProposalForm",()=>data.proposals.push({id:uid(),client:clean($("cpClient").value),event:clean($("cpEvent").value),date:$("cpDate").value,place:clean($("cpPlace").value),fee:Number($("cpFee").value)||0,valid:$("cpValid").value,status:clean($("cpStatus").value),package:clean($("cpPackage").value),terms:clean($("cpTerms").value)}));
+  bindForm("careerFinanceForm",()=>data.finance.push({id:uid(),desc:clean($("cfDesc").value),type:clean($("cfType").value),amount:Number($("cfAmount").value)||0,date:$("cfDate").value,category:clean($("cfCategory").value),status:clean($("cfStatus").value),notes:clean($("cfNotes").value)}));
+  bindForm("careerTaskForm",()=>data.tasks.push({id:uid(),title:clean($("ctTitle").value),due:$("ctDue").value,priority:clean($("ctPriority").value),category:clean($("ctCategory").value),details:clean($("ctDetails").value),done:false}));
+  bindForm("careerContractForm",()=>data.contracts.push({id:uid(),client:clean($("cdClient").value),event:clean($("cdEvent").value),date:$("cdDate").value,fee:Number($("cdFee").value)||0,terms:clean($("cdTerms").value)}));
+  bindForm("careerNoteForm",()=>data.notes.push({id:uid(),title:clean($("cnTitle").value),category:clean($("cnCategory").value),body:clean($("cnBody").value),createdAt:new Date().toISOString()}));
+
   function openPanel(){overlay.classList.add("open");document.body.classList.add("modal-open");login.hidden=false;dashboard.hidden=true;$("vyntraAdminPassword").value="";$("vyntraAdminLoginFeedback").textContent="";$("vyntraAdminPassword").focus();}
   function closePanel(){overlay.classList.remove("open");document.body.classList.remove("modal-open");}
   $("openVyntraAdmin")?.addEventListener("click",openPanel);$("closeVyntraAdmin")?.addEventListener("click",closePanel);overlay?.addEventListener("click",e=>{if(e.target===overlay)closePanel();});document.addEventListener("keydown",e=>{if(e.key==="Escape"&&overlay?.classList.contains("open"))closePanel();});
-  login?.addEventListener("submit",e=>{e.preventDefault();const pass=clean($("vyntraAdminPassword").value).toUpperCase();if(ADMIN_PASSWORDS.includes(pass)){login.hidden=true;dashboard.hidden=false;renderAdminLists();renderBookings();renderMetrics();$("vyntraAdminPassword").value="";}else{$("vyntraAdminLoginFeedback").textContent="Senha não reconhecida. Confira sua senha administrativa.";$("vyntraAdminPassword").value="";}});
+  login?.addEventListener("submit",e=>{e.preventDefault();const pass=clean($("vyntraAdminPassword").value).toUpperCase();if(ADMIN_PASSWORDS.includes(pass)){login.hidden=true;dashboard.hidden=false;renderAdminLists();renderBookings();renderMetrics();renderCareer();$("vyntraAdminPassword").value="";}else{$("vyntraAdminLoginFeedback").textContent="Senha não reconhecida. Confira sua senha administrativa.";$("vyntraAdminPassword").value="";}});
   $("vyntraAdminLogout")?.addEventListener("click",()=>{dashboard.hidden=true;login.hidden=false;$("vyntraAdminPassword").value="";});
   $("vyntraEventForm")?.addEventListener("submit",e=>{e.preventDefault();const name=clean($("vyntraEventName").value),url=$("vyntraEventLink").value?safeUrl($("vyntraEventLink").value):"";if(!name||($("vyntraEventLink").value&&!url))return;data.events.push({name,date:clean($("vyntraEventDate").value),place:clean($("vyntraEventPlace").value),url});e.target.reset();save("Nova data publicada no Presskit.");});
   $("vyntraPhotoForm")?.addEventListener("submit",e=>{e.preventDefault();const name=clean($("vyntraPhotoName").value),url=normalizeImageUrl($("vyntraPhotoUrl").value);if(!name||!url){status.textContent="Informe um nome e uma URL válida.";return;}data.photos.push({name,url});e.target.reset();save("Foto adicionada.");});
   $("vyntraTrackForm")?.addEventListener("submit",e=>{e.preventDefault();const name=clean($("vyntraTrackName").value),url=safeUrl($("vyntraTrackUrl").value);if(!name||!url){status.textContent="Informe nome e link válido.";return;}data.tracks.push({name,platform:clean($("vyntraTrackPlatform").value),url});e.target.reset();save("Música / set adicionado.");});
   $("vyntraBookingRecordForm")?.addEventListener("submit",e=>{e.preventDefault();const val=id=>clean($(id).value);const rec={client:val("crmClient"),phone:val("crmPhone"),event:val("crmEvent"),city:val("crmCity"),date:val("crmDate"),arrival:val("crmArrival"),start:val("crmStart"),end:val("crmEnd"),soundcheck:val("crmSoundcheck"),fee:Number(val("crmFee"))||0,deposit:Number(val("crmDeposit"))||0,status:val("crmStatus"),package:val("crmPackage"),notes:val("crmNotes"),createdAt:new Date().toISOString()};if(!rec.client||!rec.event||!rec.date)return;data.bookings.push(rec);logActivity("booking",`Booking registrado: ${rec.event}`);e.target.reset();$("crmStatus").value="Confirmado";save("Contratação registrada na agenda privada.");});
   $("vyntraExportData")?.addEventListener("click",()=>{const blob=new Blob([JSON.stringify({ ...data, analytics },null,2)],{type:"application/json"});const u=URL.createObjectURL(blob),a=document.createElement("a");a.href=u;a.download="vyntra-backup-privado.json";a.click();URL.revokeObjectURL(u);});
-  $("vyntraImportData")?.addEventListener("change",async e=>{const f=e.target.files?.[0];if(!f)return;try{const x=JSON.parse(await f.text());if(!x||!Array.isArray(x.events)||!Array.isArray(x.photos)||!Array.isArray(x.tracks))throw Error();data={events:x.events,photos:x.photos,tracks:x.tracks,bookings:Array.isArray(x.bookings)?x.bookings:[]};if(x.analytics)analytics={views:Number(x.analytics.views)||0,clicks:Number(x.analytics.clicks)||0,shares:Number(x.analytics.shares)||0,activity:Array.isArray(x.analytics.activity)?x.analytics.activity:[]};save("Backup importado.");e.target.value="";}catch(_){status.textContent="Backup inválido ou incompatível.";}});
+  $("vyntraImportData")?.addEventListener("change",async e=>{const f=e.target.files?.[0];if(!f)return;try{const x=JSON.parse(await f.text());if(!x||!Array.isArray(x.events)||!Array.isArray(x.photos)||!Array.isArray(x.tracks))throw Error();data={events:x.events,photos:x.photos,tracks:x.tracks,bookings:Array.isArray(x.bookings)?x.bookings:[],contacts:Array.isArray(x.contacts)?x.contacts:[],proposals:Array.isArray(x.proposals)?x.proposals:[],finance:Array.isArray(x.finance)?x.finance:[],tasks:Array.isArray(x.tasks)?x.tasks:[],contracts:Array.isArray(x.contracts)?x.contracts:[],notes:Array.isArray(x.notes)?x.notes:[]};if(x.analytics)analytics={views:Number(x.analytics.views)||0,clicks:Number(x.analytics.clicks)||0,shares:Number(x.analytics.shares)||0,activity:Array.isArray(x.analytics.activity)?x.analytics.activity:[]};save("Backup importado.");e.target.value="";}catch(_){status.textContent="Backup inválido ou incompatível.";}});
 
   load();renderPublic();renderMetrics();
   // Métricas locais: úteis para testar a navegação neste navegador, não representam todos os visitantes.
