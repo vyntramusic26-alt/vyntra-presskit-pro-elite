@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0908">
-  <meta name="description" content="VŸNTRA — ULTIMATE 4.0 OFFLINE. DJ e produtor de música eletrônica de Santo André, SP. Electronic Press Kit oficial.">
+  <meta name="description" content="VŸNTRA — ULTIMATE 5.0. DJ e produtor de música eletrônica de Santo André, SP. Electronic Press Kit oficial.">
   <meta property="og:title" content="VŸNTRA — Electronic Press Kit">
   <meta property="og:description" content="Melodic Techno, House, Afro House e Tech House. Booking, música e materiais oficiais.">
   <meta property="og:type" content="website">
-  <title>VŸNTRA — ULTIMATE 4.0 | Electronic Press Kit</title>
+  <title>VŸNTRA — ULTIMATE 5.0 | Electronic Press Kit</title>
 
 
   <style>
@@ -947,7 +947,7 @@
 
 
 
-    /* ULTIMATE 4.0 — career management modules */
+    /* ULTIMATE 5.0 — career management modules */
     .career-modules{margin:24px 0;display:grid;gap:18px}
     .career-modules h3{color:var(--gold);margin:0 0 12px}
     .career-module-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
@@ -1649,7 +1649,7 @@
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <span>© <span id="year"></span> VŸNTRA · ULTIMATE 4.0 · Offline HTML</span>
+      <span>© <span id="year"></span> VŸNTRA · ULTIMATE 5.0 · GitHub Pages</span>
       <div class="footer-tools">
         <button class="admin-launch" id="openVyntraAdmin" type="button">Área do artista · Admin ↗</button>
         <button class="small-btn" id="toggleContrast" type="button" aria-pressed="false">Contraste+</button>
@@ -1663,7 +1663,7 @@
   <div class="admin-overlay" id="vyntraAdminOverlay" role="dialog" aria-modal="true" aria-labelledby="vyntraAdminTitle">
     <div class="admin-shell">
       <div class="admin-top">
-        <div><span class="kicker">VŸNTRA · ULTIMATE 4.0 PRIVATE CAREER OS · OFFLINE</span><h2 id="vyntraAdminTitle">Painel do artista.</h2><p class="admin-intro">ULTIMATE 4.0 · Gestão integrada da carreira: contatos, propostas, contratos, financeiro, tarefas, agenda e materiais. Seus dados ficam salvos localmente neste navegador/dispositivo.</p></div>
+        <div><span class="kicker">VŸNTRA · ULTIMATE 5.0 PRIVATE CAREER OS</span><h2 id="vyntraAdminTitle">Painel do artista.</h2><p class="admin-intro">ULTIMATE 5.0 · Gestão integrada da carreira: contatos, propostas, contratos, financeiro, tarefas, agenda e materiais. Seus dados ficam salvos localmente neste navegador/dispositivo.</p></div>
         <button class="admin-close" id="closeVyntraAdmin" type="button" aria-label="Fechar painel">×</button>
       </div>
       <form class="admin-login" id="vyntraAdminLogin">
@@ -1677,8 +1677,8 @@
       </form>
       <div class="admin-dashboard" id="vyntraAdminDashboard" hidden>
         <p class="admin-intro">Gerencie os conteúdos abaixo e clique em salvar. Para fotos, use um endereço público de imagem (URL) ou um link direto de imagem do Google Drive com compartilhamento liberado.</p>
-        <div class="admin-callout">CENTRAL PRIVADA · Os registros abaixo são administrativos e não aparecem no Presskit público. Os dados ficam armazenados somente neste navegador/dispositivo; a senha é visível no código-fonte e não protege dados contra acesso técnico.</div>
-        <h3 style="color:var(--gold);margin:22px 0 8px">Visão geral · métricas locais deste dispositivo</h3>
+        <div class="admin-callout">CENTRAL ADMINISTRATIVA · Nesta edição, o Press Kit pode ser publicado no GitHub Pages. O histórico de visualizações é enviado para uma planilha Google quando o endpoint gratuito estiver configurado. Os módulos administrativos existentes ainda usam armazenamento deste navegador e NÃO sincronizam entre dispositivos; conecte um backend antes de usar como base definitiva. A senha desta tela é apenas uma barreira visual, não autenticação segura.</div>
+        <h3 style="color:var(--gold);margin:22px 0 8px">Visão geral · métricas locais + rastreamento externo (quando configurado)</h3>
         <div class="admin-insights" aria-live="polite">
           <div class="admin-metric"><small>Visualizações registradas</small><strong id="metricViews">0</strong></div>
           <div class="admin-metric"><small>Cliques em links</small><strong id="metricClicks">0</strong></div>
@@ -1755,7 +1755,7 @@
           </section>
         </div>
         <section class="career-modules" aria-label="Gestão integrada da carreira">
-          <div><h3>ULTIMATE 4.0 · Career Management</h3><p class="career-note">Central de operação da carreira. Registros privados salvos neste navegador. Use o backup para transportar os dados.</p></div>
+          <div><h3>ULTIMATE 5.0 · Career Management</h3><p class="career-note">Central de operação da carreira. Os registros administrativos desta edição ainda são salvos neste navegador; a sincronização em nuvem será ativada na etapa de backend.</p></div>
           <div class="career-kpis">
             <div class="career-kpi"><small>Contatos / contratantes</small><b id="kpiContacts">0</b></div>
             <div class="career-kpi"><small>Propostas abertas</small><b id="kpiProposals">0</b></div>
@@ -1843,7 +1843,7 @@
           <span class="admin-status" id="vyntraAdminStatus" role="status">Alterações salvas automaticamente neste navegador.</span>
           <button class="small-btn" id="vyntraAdminLogout" type="button">Bloquear painel</button>
         </div>
-        <p class="admin-help">Limitação importante: esta versão HTML salva as alterações localmente no navegador e dispositivo em que você administra. Para que atualizações apareçam automaticamente para todos os visitantes e em outros dispositivos, será necessário conectar o painel a um banco de dados e autenticação em servidor.</p>
+        <p class="admin-help">IMPORTANTE: o GitHub Pages publica apenas arquivos estáticos. O rastreamento de visitas usa um endpoint gratuito do Google Apps Script e grava data/hora na sua planilha. Os cadastros, contratos, agenda e financeiro deste painel ainda não possuem sincronização em nuvem. Não use esta tela como sistema multiusuário definitivo até conectar autenticação e banco de dados.</p>
       </div>
     </div>
   </div>
@@ -2721,7 +2721,39 @@ ${new Date(x.createdAt).toLocaleString("pt-BR")}</p><div class="item-actions"><b
   function proposalText(x){return `VŸNTRA — PROPOSTA COMERCIAL\n\nContratante: ${x.client}\nEvento: ${x.event}\nData: ${x.date||"A definir"}\nLocal: ${x.place||"A definir"}\nCachê proposto: ${money(x.fee)}\nValidade: ${x.valid||"A definir"}\nPacote: ${x.package||"A definir"}\nStatus interno: ${x.status}\n\nCONDIÇÕES\n${x.terms||"A alinhar entre as partes."}\n\nBooking: vyntramusic26@gmail.com\nDocumento gerado localmente para revisão.`;}
   function contractText(x){return `MINUTA / DOCUMENTO-BASE DE CONTRATAÇÃO ARTÍSTICA — VŸNTRA\n\nCONTRATANTE: ${x.client}\nARTISTA: VŸNTRA\nEVENTO: ${x.event}\nDATA: ${x.date||"A definir"}\nVALOR: ${money(x.fee)}\n\nCONDIÇÕES COMERCIAIS E OPERACIONAIS\n${x.terms||"A definir entre as partes."}\n\nAs partes deverão revisar e completar dados cadastrais, prazos, responsabilidades, cancelamento, forma de pagamento e assinaturas antes de utilizar este documento.\n\nBooking: vyntramusic26@gmail.com\nDocumento-base gerado offline; não constitui assinatura eletrônica.`;}
   function downloadText(filename,content){const blob=new Blob([content],{type:"text/plain;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
-  function printDocument(title,content){const w=window.open("","_blank");if(!w){alert("O navegador bloqueou a janela. Permita pop-ups para imprimir o documento.");return;}const safe=esc(content).replace(/\n/g,"<br>");w.document.write(`<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>${esc(title)}</title><style>body{font:14px/1.7 Arial,sans-serif;color:#171717;max-width:820px;margin:48px auto;padding:0 28px}h1{font-size:22px;letter-spacing:2px;border-bottom:2px solid #b38b4b;padding-bottom:14px}p{white-space:normal}.print{position:fixed;right:20px;top:20px;padding:10px 16px;background:#171717;color:white;border:0;border-radius:6px;cursor:pointer}@media print{.print{display:none}body{margin:20px auto}}</style><body><button class="print" onclick="window.print()">Imprimir / Salvar PDF</button><h1>${esc(title)}</h1><p>${safe}</p></body></html>`);w.document.close();}
+  function printDocument(title,content){const w=window.open("","_blank");if(!w){alert("O navegador bloqueou a janela. Permita pop-ups para imprimir o documento.");return;}const safe=esc(content).replace(/\n/g,"<br>");w.document.write(`<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>${esc(title)}</title><style>body{font:14px/1.7 Arial,sans-serif;color:#171717;max-width:820px;margin:48px auto;padding:0 28px}h1{font-size:22px;letter-spacing:2px;border-bottom:2px solid #b38b4b;padding-bottom:14px}p{white-space:normal}.print{position:fixed;right:20px;top:20px;padding:10px 16px;background:#171717;color:white;border:0;border-radius:6px;cursor:pointer}@media print{.print{display:none}body{margin:20px auto}}</style><body><button class="print" onclick="window.print()">Imprimir / Salvar PDF</button><h1>${esc(title)}</h1><p>${safe}</p>
+<script>
+/* VŸNTRA 5.0 — rastreamento externo opcional.
+   Publique o Google Apps Script fornecido no pacote e cole a URL abaixo.
+   O script registra data/hora, código do link, página, origem e ID aleatório do navegador.
+   Não coleta nome real, IP, e-mail ou localização precisa. */
+(() => {
+  const TRACKING_ENDPOINT = "COLE_AQUI_A_URL_DO_WEB_APP_GOOGLE_APPS_SCRIPT";
+  if (!/^https:\/\/script\.google\.com\/macros\/s\//.test(TRACKING_ENDPOINT)) return;
+  const params = new URLSearchParams(location.search);
+  const ref = (params.get("ref") || "direto").slice(0,100);
+  const viewer = (params.get("viewer") || "").slice(0,100);
+  let visitorId = "";
+  try {
+    visitorId = localStorage.getItem("vyntra_anon_visitor_id") || "";
+    if (!visitorId) {
+      visitorId = (crypto.randomUUID ? crypto.randomUUID() : "v-"+Date.now()+"-"+Math.random().toString(36).slice(2));
+      localStorage.setItem("vyntra_anon_visitor_id", visitorId);
+    }
+  } catch (_) { visitorId = "sessao-temporaria"; }
+  const payload = new URLSearchParams({
+    action: "visit", ref, viewer, page: location.pathname,
+    source: document.referrer || "acesso-direto", visitor_id: visitorId,
+    title: document.title
+  });
+  // Requisição simples tipo beacon por imagem: não depende de CORS nem bloqueia a página.
+  const pixel = new Image();
+  pixel.referrerPolicy = "no-referrer";
+  pixel.src = TRACKING_ENDPOINT + "?" + payload.toString() + "&t=" + Date.now();
+})();
+<\/script>
+
+</body></html>`);w.document.close();}
   function bindForm(id,handler){$(id)?.addEventListener("submit",e=>{e.preventDefault();handler();e.target.reset();save("Registro salvo localmente.");});}
   bindForm("careerContactForm",()=>data.contacts.push({id:uid(),name:clean($("ccName").value),person:clean($("ccPerson").value),phone:clean($("ccPhone").value),email:clean($("ccEmail").value),city:clean($("ccCity").value),type:clean($("ccType").value),notes:clean($("ccNotes").value)}));
   bindForm("careerProposalForm",()=>data.proposals.push({id:uid(),client:clean($("cpClient").value),event:clean($("cpEvent").value),date:$("cpDate").value,place:clean($("cpPlace").value),fee:Number($("cpFee").value)||0,valid:$("cpValid").value,status:clean($("cpStatus").value),package:clean($("cpPackage").value),terms:clean($("cpTerms").value)}));
@@ -2746,6 +2778,38 @@ ${new Date(x.createdAt).toLocaleString("pt-BR")}</p><div class="item-actions"><b
   // Métricas locais: úteis para testar a navegação neste navegador, não representam todos os visitantes.
   if(!sessionStorage.getItem("vyntra_view_counted")){analytics.views++;sessionStorage.setItem("vyntra_view_counted","1");logActivity("view","Abertura do Presskit");}
   document.addEventListener("click",e=>{const a=e.target.closest("a,button");if(!a)return;const id=a.id||"",label=(a.textContent||a.getAttribute("aria-label")||a.href||"").trim().slice(0,90);if(id==="shareOpen"||id==="copyPresskit"||id==="sharePresskit"){analytics.shares++;logActivity("share",label||"Compartilhamento");}else if(a.tagName==="A"&&(a.href.startsWith("http")||["#booking","#musica"].includes(a.getAttribute("href")))){analytics.clicks++;logActivity("click",label||a.href);}localStorage.setItem(ANALYTICS_KEY,JSON.stringify(analytics));renderMetrics();},true);
+})();
+</script>
+
+
+<script>
+/* VŸNTRA 5.0 — rastreamento externo opcional.
+   Publique o Google Apps Script fornecido no pacote e cole a URL abaixo.
+   O script registra data/hora, código do link, página, origem e ID aleatório do navegador.
+   Não coleta nome real, IP, e-mail ou localização precisa. */
+(() => {
+  const TRACKING_ENDPOINT = "COLE_AQUI_A_URL_DO_WEB_APP_GOOGLE_APPS_SCRIPT";
+  if (!/^https:\/\/script\.google\.com\/macros\/s\//.test(TRACKING_ENDPOINT)) return;
+  const params = new URLSearchParams(location.search);
+  const ref = (params.get("ref") || "direto").slice(0,100);
+  const viewer = (params.get("viewer") || "").slice(0,100);
+  let visitorId = "";
+  try {
+    visitorId = localStorage.getItem("vyntra_anon_visitor_id") || "";
+    if (!visitorId) {
+      visitorId = (crypto.randomUUID ? crypto.randomUUID() : "v-"+Date.now()+"-"+Math.random().toString(36).slice(2));
+      localStorage.setItem("vyntra_anon_visitor_id", visitorId);
+    }
+  } catch (_) { visitorId = "sessao-temporaria"; }
+  const payload = new URLSearchParams({
+    action: "visit", ref, viewer, page: location.pathname,
+    source: document.referrer || "acesso-direto", visitor_id: visitorId,
+    title: document.title
+  });
+  // Requisição simples tipo beacon por imagem: não depende de CORS nem bloqueia a página.
+  const pixel = new Image();
+  pixel.referrerPolicy = "no-referrer";
+  pixel.src = TRACKING_ENDPOINT + "?" + payload.toString() + "&t=" + Date.now();
 })();
 </script>
 
